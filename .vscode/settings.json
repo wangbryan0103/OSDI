@@ -1,0 +1,24 @@
+{
+    "files.associations": {
+        "__config": "c",
+        "system_call.h": "c",
+        "locale": "c",
+        "__locale": "c",
+        "ios": "c",
+        "simple_alloc.h": "c",
+        "mmu.h": "c",
+        "library.h": "c",
+        "variant": "c",
+        "bitset": "c",
+        "initializer_list": "c",
+        "string": "c",
+        "string_view": "c",
+        "allocate.h": "c",
+        "mailbox.h": "c",
+        "typeinfo": "c",
+        "thread.h": "c",
+        "stddef.h": "c",
+        "ostream": "c",
+        "initramfs.h": "c"
+    }
+}
